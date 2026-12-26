@@ -1,0 +1,47 @@
+spring:
+  application:
+    name: docmind
+  datasource:
+    url: jdbc:postgresql://localhost:5433/docmind
+    username: docmind
+    password: docmind
+  sql:
+    init:
+      mode: always
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 20MB
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen2.5:3b
+          temperature: 0.1
+      embedding:
+        options:
+          model: nomic-embed-text
+      init:
+        pull-model-strategy: when_missing
+        timeout: 15m
+    vectorstore:
+      pgvector:
+        initialize-schema: true
+        index-type: HNSW
+        distance-type: COSINE_DISTANCE
+        dimensions: 768
+
+docmind:
+  retrieval:
+    top-k: 4
+    similarity-threshold: 0.55
+  ingest:
+    chunk-size: 120
+    load-samples-on-startup: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

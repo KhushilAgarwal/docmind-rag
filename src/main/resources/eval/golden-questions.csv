@@ -1,0 +1,31 @@
+question|expectedSource
+Can the same person create and approve a payment?|payments-policy.md
+How are beneficiary account numbers stored?|payments-policy.md
+What happens if a payment stays in pending approval for over a day?|payments-policy.md
+Who approves payments above ten lakh rupees?|payments-policy.md
+What happens if the same bank statement file is uploaded twice?|reconciliation-guide.md
+Which statement file formats are supported?|reconciliation-guide.md
+How quickly must unmatched statement lines be reviewed?|reconciliation-guide.md
+How is a statement line matched to a payment?|reconciliation-guide.md
+How fast must I respond to a P1 incident?|oncall-runbook.md
+How many times are failed webhooks retried?|oncall-runbook.md
+How do I tell a real gateway outage from delayed messages?|oncall-runbook.md
+When should a P1 be escalated to the engineering manager?|oncall-runbook.md
+How many paid leave days do employees get?|leave-policy.md
+Can unused leave be carried forward?|leave-policy.md
+When is a medical certificate needed for sick leave?|leave-policy.md
+Within how many days must an expense claim be submitted?|expense-policy.md
+Can a manager approve their own expense claim?|expense-policy.md
+What is the hotel limit per night in a metro city?|expense-policy.md
+When are approved expense claims paid?|expense-policy.md
+On which days are production releases allowed?|deployment-guide.md
+What is needed before a production release?|deployment-guide.md
+What should the release owner do if the error rate doubles after deployment?|deployment-guide.md
+Who approves a hotfix outside the release window?|deployment-guide.md
+How long can production database access be granted for?|security-policy.md
+Where must API keys be stored?|security-policy.md
+How quickly must a leaked secret be rotated?|security-policy.md
+How must customer bank details be handled?|security-policy.md
+After how long must a laptop lock when idle?|security-policy.md
+How many people must approve production write access?|security-policy.md
+Why are releases blocked at the end of the month?|deployment-guide.md
